@@ -28,11 +28,55 @@ export const ROUTES: RouteData[] = [
     duration: "1 hour",
     image: "/images/destinations/ambaji.jpg",
     description:
-      "Ambaji Temple is one of the most sacred Shakti Peethas in Gujarat, located just 45 km from Palanpur. Travel comfortably in an AC cab with A K Tours and Travels and make your pilgrimage hassle-free.",
-    highlights: ["Ambaji Temple", "Gabbar Hill", "Mansarovar", "Kumbhariya Jain Temple"],
-    metaTitle: "Palanpur to Ambaji Taxi | A K Tours and Travels",
+      "Ambaji Temple is one of the most sacred Shakti Peethas in Gujarat. Located just 45 km from Palanpur, it is the perfect destination for a peaceful one-day pilgrimage. A K Tours and Travels offers clean, AC cabs for your Ambaji darshan. Whether you are traveling with family or a group, our experienced drivers will ensure a comfortable and safe journey. We also provide round-trip packages with flexible pickup times.",
+    highlights: [
+      "Quick 1-hour journey from Palanpur",
+      "Perfect for 1-day family pilgrimage",
+      "Clean AC cars (Dzire, Ertiga, Innova)",
+      "Round-trip packages available",
+      "Doorstep pickup from Kanoder & Palanpur"
+    ],
+    metaTitle: "Palanpur to Ambaji Taxi | Darshan Cab Service | A K Tours",
     metaDesc:
-      "Book Palanpur to Ambaji taxi at the best price. AC cabs, verified drivers, 24x7 service. Call +91 99793 57086 for booking.",
+      "Book Palanpur to Ambaji taxi for a comfortable darshan trip. 24x7 AC cab service, verified drivers, round-trip packages. Call +91 99793 57086.",
+    isTopRoute: true,
+    multiDay: false,
+    bestTimeToVisit: "The best time to visit is during Navratri (September/October) for the grand festival. However, the temple is open year-round. Early morning darshan (before 9 AM) is highly recommended to avoid crowds.",
+    whatIncluded: [
+      "AC cab with a polite, local driver",
+      "Fuel charges included",
+      "One-way drop or round-trip (waiting included)",
+      "Pickup from your home in Palanpur",
+      "Drop directly at the Ambaji Temple parking"
+    ],
+    longContent: `
+      <h3 class="text-xl font-bold mt-6 mb-3">Why Book a Cab for Ambaji Darshan?</h3>
+      <p>Ambaji is just 45 km from Palanpur, making it an ideal destination for a quick one-day trip. Instead of relying on crowded buses, booking a private cab allows you to travel at your own pace. You can leave early in the morning, have a peaceful darshan at the Ambaji Temple, visit the Gabbar Hill, and return home by evening. Our drivers are familiar with the temple routes and parking areas, ensuring a hassle-free experience.</p>
+
+      <h3 class="text-xl font-bold mt-6 mb-3">Our Fleet for the Ambaji Route</h3>
+      <p>For a short 1-hour journey, our <strong>Swift Dzire</strong> or <strong>Hyundai Aura</strong> are perfect for small families. If you are traveling with a larger family (up to 6 people), the <strong>Maruti Ertiga</strong> offers excellent comfort. For a premium experience, the <strong>Toyota Innova Crysta</strong> is the best choice.</p>
+
+      <h3 class="text-xl font-bold mt-6 mb-3">Round-Trip & Fare Details</h3>
+      <p>We offer highly affordable round-trip packages for Ambaji. The fare depends on the car type and the total waiting time. Toll taxes are not applicable on this route. For the best quote and to book your cab, call us today at <strong>+91 99793 57086</strong>.</p>
+    `,
+    faqs: [
+      {
+        q: "How much time does it take from Palanpur to Ambaji?",
+        a: "It takes approximately 1 hour (45 km) via the Palanpur-Ambaji highway, depending on traffic.",
+      },
+      {
+        q: "Do you provide round-trip cabs with waiting time?",
+        a: "Yes, our round-trip package includes waiting time at Ambaji so you can comfortably complete your darshan.",
+      },
+      {
+        q: "Is Gabbar Hill included in the trip?",
+        a: "Yes, if you book a round-trip, our driver can take you to the Gabbar Hill Ropeway station as well.",
+      },
+      {
+        q: "Are there any extra toll taxes for this route?",
+        a: "No, there are no toll taxes on the Palanpur to Ambaji route. You only pay the cab fare.",
+      },
+    ]
   },
   {
     slug: "palanpur-to-mount-abu",
@@ -42,11 +86,55 @@ export const ROUTES: RouteData[] = [
     duration: "2.5 hours",
     image: "/images/destinations/mount-abu.jpg",
     description:
-      "Mount Abu is the only hill station in Rajasthan. Located 120 km from Palanpur, it's the perfect weekend getaway with Nakki Lake, Dilwara Temple, Guru Shikhar, and breathtaking sunset points.",
-    highlights: ["Nakki Lake", "Dilwara Temple", "Guru Shikhar", "Sunset Point"],
-    metaTitle: "Palanpur to Mount Abu Taxi | A K Tours and Travels",
+      "Escape the heat and head to Rajasthan's only hill station, Mount Abu. Located 120 km from Palanpur, it is the perfect weekend getaway for families and couples. A K Tours and Travels provides comfortable AC cabs for this scenic 2.5-hour drive. Our drivers are experts at navigating the hilly ghat roads, ensuring a safe journey. Visit Nakki Lake, Dilwara Temple, and Guru Shikhar with ease.",
+    highlights: [
+      "Comfortable AC SUVs for hill driving",
+      "Weekend getaway packages",
+      "Expert drivers for ghat roads",
+      "Doorstep pickup in Palanpur",
+      "Cover Nakki Lake, Dilwara Temple"
+    ],
+    metaTitle: "Palanpur to Mount Abu Taxi | Hill Station Cab | A K Tours",
     metaDesc:
-      "Palanpur to Mount Abu cab booking at affordable rates. AC Innova, Ertiga available. Call +91 99793 57086.",
+      "Book Palanpur to Mount Abu cab for a perfect weekend trip. AC cars, expert hill drivers, and round-trip packages. Call +91 99793 57086.",
+    isTopRoute: true,
+    multiDay: false,
+    bestTimeToVisit: "Mount Abu is a year-round destination. However, March to June is the peak season when people visit to escape the heat. Monsoon (July-Sept) offers lush greenery, but be cautious of slippery roads.",
+    whatIncluded: [
+      "AC cab with an experienced hill driver",
+      "Fuel charges included",
+      "One-way or round-trip (2-3 days)",
+      "Pickup from Palanpur",
+      "Sightseeing assistance in Mount Abu"
+    ],
+    longContent: `
+      <h3 class="text-xl font-bold mt-6 mb-3">Your Perfect Weekend Getaway to Mount Abu</h3>
+      <p>Mount Abu is the only hill station in Rajasthan and a favorite tourist spot for Gujaratis. The 120 km journey from Palanpur takes you through beautiful landscapes and the winding ghat roads. Booking a private cab with A K Tours gives you the freedom to stop for photography, enjoy local food, and travel at your own pace.</p>
+
+      <h3 class="text-xl font-bold mt-6 mb-3">Safety on Hilly Terrain</h3>
+      <p>Driving on ghat roads requires skill. All our drivers are highly experienced and trained to drive on hilly terrains. We recommend the <strong>Toyota Innova Crysta</strong> or <strong>Maruti Ertiga</strong> for this route, as these SUVs provide the best suspension and safety on curves.</p>
+
+      <h3 class="text-xl font-bold mt-6 mb-3">Sightseeing & Itinerary</h3>
+      <p>Most customers book a 2-day round-trip. Our driver will take you to Nakki Lake, Dilwara Temples, Guru Shikhar, and Sunset Point. You don't have to worry about local transport in Mount Abu. For booking and custom itinerary, call us at <strong>+91 99793 57086</strong>.</p>
+    `,
+    faqs: [
+      {
+        q: "How long does it take from Palanpur to Mount Abu?",
+        a: "The journey takes approximately 2.5 to 3 hours, depending on the traffic and your halts.",
+      },
+      {
+        q: "Do you offer 2-day round-trip packages?",
+        a: "Yes, most of our customers prefer a 2-day package where the cab stays with them in Mount Abu for local sightseeing.",
+      },
+      {
+        q: "Are your drivers experienced in driving on hills?",
+        a: "Absolutely. We assign drivers who are highly experienced in navigating the ghat roads of Mount Abu safely.",
+      },
+      {
+        q: "Which car is best for a family of 5?",
+        a: "The Maruti Ertiga is highly recommended for a family of 5. It offers good luggage space and comfort.",
+      },
+    ]
   },
   {
     slug: "palanpur-to-ahmedabad",
@@ -70,11 +158,55 @@ export const ROUTES: RouteData[] = [
     duration: "3.5 hours",
     image: "/images/destinations/udaipur.jpg",
     description:
-      "Udaipur — the City of Lakes. Located 180 km from Palanpur, it's the perfect trip for Lake Pichola, City Palace, Jag Mandir, and other iconic spots.",
-    highlights: ["Lake Pichola", "City Palace", "Jag Mandir", "Saheliyon Ki Bari"],
-    metaTitle: "Palanpur to Udaipur Taxi | A K Tours and Travels",
+      "Udaipur, the City of Lakes, is one of the most romantic and historically rich cities in India. Located 180 km from Palanpur, it makes for a perfect weekend trip. A K Tours and Travels offers premium outstation cab services to Udaipur. Travel comfortably in our AC Innova or Ertiga and explore the majestic City Palace, Lake Pichola, and Jag Mandir with our reliable drivers.",
+    highlights: [
+      "3.5 hours scenic drive",
+      "Premium AC cars for comfort",
+      "Ideal for family & couple trips",
+      "Visit City Palace & Lake Pichola",
+      "Doorstep pickup from Palanpur"
+    ],
+    metaTitle: "Palanpur to Udaipur Cab | Weekend Tour Taxi | A K Tours",
     metaDesc:
-      "Palanpur to Udaipur cab service at the best rates. Comfortable AC cars, experienced drivers. Call +91 99793 57086.",
+      "Book Palanpur to Udaipur taxi at best rates. Comfortable AC cabs for weekend trips. Visit City Palace, Lake Pichola. Call +91 99793 57086.",
+    isTopRoute: true,
+    multiDay: false,
+    bestTimeToVisit: "September to March is the best time to visit Udaipur. The weather is pleasant for sightseeing and boating on the lakes.",
+    whatIncluded: [
+      "AC cab with a professional driver",
+      "Fuel charges included",
+      "One-way drop or round-trip",
+      "Pickup from Palanpur",
+      "Drop at your hotel or any location in Udaipur"
+    ],
+    longContent: `
+      <h3 class="text-xl font-bold mt-6 mb-3">Explore the Royal City of Udaipur</h3>
+      <p>Udaipur is famous for its stunning lakes, grand palaces, and rich Rajputana heritage. A 3.5-hour drive from Palanpur takes you directly into this royal city. Whether you are planning a romantic getaway or a family vacation, traveling by a private cab ensures maximum comfort and flexibility.</p>
+
+      <h3 class="text-xl font-bold mt-6 mb-3">Best Places to Visit in Udaipur</h3>
+      <p>Our drivers can guide you to the top attractions. Don't miss the breathtaking views from the <strong>City Palace</strong>, the boat ride at <strong>Lake Pichola</strong>, the beautiful <strong>Saheliyon Ki Bari</strong>, and the spectacular evening show at Bagore Ki Haveli.</p>
+
+      <h3 class="text-xl font-bold mt-6 mb-3">One-Way Drop & Round-Trip Options</h3>
+      <p>We provide both one-way drops (if you plan to return by train or flight) and round-trip cabs. Toll taxes and state permits for Rajasthan are charged extra at actuals. For the best quote on this route, call us at <strong>+91 99793 57086</strong>.</p>
+    `,
+    faqs: [
+      {
+        q: "What is the distance and time from Palanpur to Udaipur?",
+        a: "The distance is approximately 180 km, and it takes about 3.5 to 4 hours by car.",
+      },
+      {
+        q: "Can I book a cab for local sightseeing in Udaipur?",
+        a: "Yes, if you book a round-trip package, the cab will stay with you for local sightseeing in Udaipur.",
+      },
+      {
+        q: "Which car is best for this route?",
+        a: "For a family, the Toyota Innova Crysta or Maruti Ertiga is best. For small groups, the Swift Dzire is very economical.",
+      },
+      {
+        q: "Do we need to pay Rajasthan state tax?",
+        a: "Yes, if entering Rajasthan, state border taxes apply as per government rules. They are charged at actuals.",
+      },
+    ]
   },
   {
     slug: "palanpur-to-dwarka",
@@ -84,11 +216,55 @@ export const ROUTES: RouteData[] = [
     duration: "9 hours",
     image: "/images/destinations/dwarka.jpg",
     description:
-      "Dwarkadhish Temple is one of the four sacred Char Dhams of Gujarat. Located 520 km from Palanpur, ideal for an overnight or 2-day pilgrimage trip.",
-    highlights: ["Dwarkadhish Temple", "Bet Dwarka", "Nageshwar Jyotirlinga", "Rukmini Devi Temple"],
-    metaTitle: "Palanpur to Dwarka Taxi | A K Tours and Travels",
+      "Embark on a spiritual journey to the sacred city of Dwarka with A K Tours and Travels. Located 520 km from Palanpur, Dwarka is home to the renowned Dwarkadhish Temple, one of the Char Dhams of India. We offer comfortable AC outstation cabs for a smooth 9-hour journey. Our experienced drivers ensure a safe and peaceful pilgrimage for you and your family. Book our round-trip packages for a complete Dwarka and Bet Dwarka darshan.",
+    highlights: [
+      "Comfortable AC cabs for long journeys",
+      "Ideal for family pilgrimages",
+      "Visit Dwarkadhish & Bet Dwarka",
+      "Experienced highway drivers",
+      "Doorstep pickup from Palanpur"
+    ],
+    metaTitle: "Palanpur to Dwarka Taxi | Char Dham Cab Service | A K Tours",
     metaDesc:
-      "Palanpur to Dwarka yatra cab booking. AC Innova, Mini Bus available. Call +91 99793 57086.",
+      "Book Palanpur to Dwarka cab for a peaceful pilgrimage. 24x7 AC cabs (Innova, Ertiga) with experienced drivers. Call +91 99793 57086 for best rates.",
+    isTopRoute: true,
+    multiDay: true,
+    bestTimeToVisit: "October to March is the best time for Dwarka darshan. The weather is pleasant. Avoid May and June due to extreme heat. Janmashtami is the grandest festival here.",
+    whatIncluded: [
+      "AC cab with an experienced driver",
+      "Fuel charges included",
+      "One-way drop or multi-day round-trip",
+      "Pickup from Palanpur",
+      "Assistance with local temple routes"
+    ],
+    longContent: `
+      <h3 class="text-xl font-bold mt-6 mb-3">Your Spiritual Journey to Dwarka</h3>
+      <p>Dwarka is not just a city; it's a deeply spiritual experience. As one of the four sacred Char Dhams, it attracts millions of devotees every year. The 520 km journey from Palanpur takes about 9 hours, but in our comfortable AC cabs, the ride feels effortless. You can travel with your family, stop for refreshments, and reach Dwarka feeling fresh for the darshan.</p>
+
+      <h3 class="text-xl font-bold mt-6 mb-3">Why Book a Private Cab for Dwarka?</h3>
+      <p>Trains to Dwarka are often crowded, and local transport in the city can be expensive. Booking a round-trip cab from A K Tours gives you the freedom to visit the <strong>Dwarkadhish Temple</strong>, <strong>Bet Dwarka</strong>, <strong>Nageshwar Jyotirlinga</strong>, and <strong>Rukmini Devi Temple</strong> at your own pace. Our drivers act as your local guides, helping you navigate the temple timings and parking areas.</p>
+
+      <h3 class="text-xl font-bold mt-6 mb-3">Recommended Fleet & Fare</h3>
+      <p>For a 9-hour journey, we highly recommend the <strong>Toyota Innova Crysta</strong> for maximum comfort, or the <strong>Maruti Ertiga</strong> for families of 6. For larger groups, our <strong>Force Urbania Mini Bus</strong> is the best choice. Toll taxes and state permits are extra at actuals. Call us at <strong>+91 99793 57086</strong> to plan your Dwarka trip.</p>
+    `,
+    faqs: [
+      {
+        q: "How long does it take from Palanpur to Dwarka?",
+        a: "It takes approximately 9 to 10 hours via the highway, depending on traffic and your rest stops.",
+      },
+      {
+        q: "Do you provide a 2-day or 3-day Dwarka-Somnath package?",
+        a: "Yes, we offer combined Dwarka and Somnath tour packages which are highly popular among pilgrims.",
+      },
+      {
+        q: "Which car is best for a family of 5?",
+        a: "The Toyota Innova Crysta or Maruti Ertiga is ideal for a family of 5 with luggage for a long trip.",
+      },
+      {
+        q: "Are there any hidden charges?",
+        a: "No, our base fare includes driver allowance and fuel. Tolls and parking are charged extra with receipts.",
+      },
+    ]
   },
   {
     slug: "palanpur-to-somnath",
@@ -98,11 +274,55 @@ export const ROUTES: RouteData[] = [
     duration: "10 hours",
     image: "/images/destinations/somnath.jpg",
     description:
-      "Somnath Temple — a revered Jyotirlinga and the pride of Gujarat. Located 580 km from Palanpur, ideal to combine with a complete Gujarat tour.",
-    highlights: ["Somnath Temple", "Bhalka Tirth", "Triveni Sangam", "Prabhas Patan Museum"],
-    metaTitle: "Palanpur to Somnath Taxi | A K Tours and Travels",
+      "Visit the majestic Somnath Temple, the first among the twelve Jyotirlingas of Lord Shiva. Located 580 km from Palanpur, we make this long journey comfortable and memorable with our premium outstation cab service. A K Tours and Travels offers AC SUVs like Innova Crysta and Ertiga, driven by expert highway drivers. We also provide customizable multi-day packages to cover Somnath, Dwarka, and Diu.",
+    highlights: [
+      "Travel to the first Jyotirlinga",
+      "Comfortable AC SUVs for long trips",
+      "Customizable multi-day packages",
+      "Safe & secure journey",
+      "Doorstep pickup in Palanpur"
+    ],
+    metaTitle: "Palanpur to Somnath Taxi | Jyotirlinga Darshan | A K Tours",
     metaDesc:
-      "Palanpur to Somnath cab with experienced drivers. Best rates, AC cars. Call +91 99793 57086.",
+      "Book Palanpur to Somnath cab at best rates. 24x7 outstation taxi for Somnath & Dwarka tour. AC Innova & Ertiga available. Call +91 99793 57086.",
+    isTopRoute: true,
+    multiDay: true,
+    bestTimeToVisit: "October to February is the best time to visit Somnath. The weather is cool and comfortable. Maha Shivratri is celebrated with great grandeur here.",
+    whatIncluded: [
+      "AC cab with a professional driver",
+      "Fuel charges included",
+      "One-way drop or round-trip",
+      "Pickup from Palanpur",
+      "Flexible itinerary for Gujarat tour"
+    ],
+    longContent: `
+      <h3 class="text-xl font-bold mt-6 mb-3">Experience the Divinity of Somnath</h3>
+      <p>Standing tall on the shores of the Arabian Sea, Somnath Temple is a marvel of architecture and faith. Traveling 580 km from Palanpur to Somnath is a journey worth taking. Instead of dealing with crowded trains, our private cab service allows you to travel with your family in privacy and comfort. You can also combine this trip with a visit to the Somnath beach and the light and sound show in the evening.</p>
+
+      <h3 class="text-xl font-bold mt-6 mb-3">Gujarat Tour Packages</h3>
+      <p>Many of our customers book a 4-day Gujarat tour that covers Palanpur -> Dwarka -> Somnath -> Diu -> Palanpur. We offer highly competitive rates for such multi-day round-trips. The cab will stay with you throughout the journey, giving you complete flexibility.</p>
+
+      <h3 class="text-xl font-bold mt-6 mb-3">Book Your Yatra</h3>
+      <p>For long journeys, we prioritize your safety. Our vehicles are thoroughly checked, and our drivers are well-rested. To book your Somnath yatra or a complete Gujarat tour, call us at <strong>+91 99793 57086</strong>.</p>
+    `,
+    faqs: [
+      {
+        q: "What is the distance from Palanpur to Somnath?",
+        a: "The distance is approximately 580 km, and the journey takes about 10 to 11 hours.",
+      },
+      {
+        q: "Can I book a round-trip cab for Somnath and Dwarka?",
+        a: "Yes, our multi-day round-trip packages are perfect for covering both Somnath and Dwarka in one trip.",
+      },
+      {
+        q: "Do you provide Tempo Traveller or Urbania for large groups?",
+        a: "Yes, we have Force Urbania and Tempo Travellers available for large families and group pilgrimages.",
+      },
+      {
+        q: "Is night driving safe on this route?",
+        a: "Yes, our drivers are highly experienced with the Gujarat highways. However, we recommend starting early morning for a more relaxed journey.",
+      },
+    ]
   },
   {
     slug: "palanpur-to-kutch",
@@ -112,11 +332,55 @@ export const ROUTES: RouteData[] = [
     duration: "7 hours",
     image: "/images/destinations/kutch.jpg",
     description:
-      "The White Rann of Kutch — a world-famous salt desert. Best visited during Rann Utsav (Nov-Feb). Located 400 km from Palanpur.",
-    highlights: ["White Rann", "Kalo Dungar", "Bhuj", "Mandvi Beach"],
-    metaTitle: "Palanpur to Kutch Taxi | A K Tours and Travels",
+      "Witness the endless white desert of the Rann of Kutch with A K Tours and Travels. Located 400 km from Palanpur, the Rann Utsav is a spectacular festival of culture and nature. We provide 24x7 outstation cab services to Bhuj, Dhordo, and the White Rann. Our AC SUVs and Innova Crysta ensure a smooth 7-hour journey across the Kutch district, making your Rann Utsav trip truly unforgettable.",
+    highlights: [
+      "Travel to the White Rann",
+      "Ideal for Rann Utsav (Nov-Feb)",
+      "AC SUVs for desert terrain",
+      "Experienced local drivers",
+      "Doorstep pickup in Palanpur"
+    ],
+    metaTitle: "Palanpur to Kutch Taxi | Rann Utsav Cab Service | A K Tours",
     metaDesc:
-      "Palanpur to Rann of Kutch cab booking. Rann Utsav packages available. Call +91 99793 57086.",
+      "Book Palanpur to Rann of Kutch cab for Rann Utsav. 24x7 AC cab service to Bhuj & Dhordo. Verified drivers. Call +91 99793 57086.",
+    isTopRoute: true,
+    multiDay: true,
+    bestTimeToVisit: "November to February is the only time to visit the White Rann, as the Rann Utsav festival takes place during this period. The weather is cool and perfect.",
+    whatIncluded: [
+      "AC cab with a knowledgeable driver",
+      "Fuel charges included",
+      "One-way drop or round-trip",
+      "Pickup from Palanpur",
+      "Assistance with Kutch permits (if needed)"
+    ],
+    longContent: `
+      <h3 class="text-xl font-bold mt-6 mb-3">Your Gateway to the White Rann</h3>
+      <p>The Rann of Kutch is one of the most unique destinations in India. The vast white salt desert, especially during the full moon nights of the Rann Utsav, is a sight to behold. The 400 km drive from Palanpur takes about 7 hours, passing through the culturally rich landscapes of Kutch. Our reliable cab service ensures you reach your tent city or hotel in Bhuj/Dhordo safely.</p>
+
+      <h3 class="text-xl font-bold mt-6 mb-3">Top Places to Visit in Kutch</h3>
+      <p>When you book a cab with us, you aren't just getting a ride; you are getting a flexible tour. Our drivers can take you to the <strong>White Rann</strong>, <strong>Kalo Dungar</strong> (the highest point in Kutch), <strong>Bhuj</strong> for local handicrafts, and the beautiful <strong>Mandvi Beach</strong>.</p>
+
+      <h3 class="text-xl font-bold mt-6 mb-3">Kutch Tour Packages</h3>
+      <p>Since Kutch is a large district, we recommend a 3-4 day round-trip package from Palanpur. This allows you to explore the desert thoroughly without rushing. Toll taxes and state permits are extra. For custom Kutch tour packages, call us at <strong>+91 99793 57086</strong>.</p>
+    `,
+    faqs: [
+      {
+        q: "How far is the White Rann from Palanpur?",
+        a: "The White Rann (Dhordo) is approximately 400-420 km from Palanpur, taking around 7 to 8 hours by car.",
+      },
+      {
+        q: "When is the best time to visit Kutch?",
+        a: "The Rann Utsav usually starts in November and ends in February. This is the best time as the weather is pleasant.",
+      },
+      {
+        q: "Do I need permits to enter the White Rann?",
+        a: "Yes, a small permit is required to enter the White Rann. Our drivers can assist you with the process or get it done in advance.",
+      },
+      {
+        q: "Which cars are best for a Kutch trip?",
+        a: "SUVs like the Toyota Innova Crysta and Maruti Ertiga are best due to their comfort on long highways and some off-road desert tracks.",
+      },
+    ]
   },
   {
     slug: "palanpur-to-deesa",
@@ -165,11 +429,55 @@ export const ROUTES: RouteData[] = [
     duration: "3 hours",
     image: "/images/destinations/airport.jpg",
     description:
-      "On-time airport transfer from Palanpur to Ahmedabad International Airport. Early morning and late-night pickups available with guaranteed punctuality.",
-    highlights: ["Ahmedabad Airport", "On-Time Pickup", "24x7 Available"],
-    metaTitle: "Palanpur to Ahmedabad Airport Taxi | A K Tours and Travels",
+      "Never miss a flight again! A K Tours and Travels provides on-time, premium airport transfer services from Palanpur to Sardar Vallabhbhai Patel International Airport (AMD), Ahmedabad. We offer 24x7 service, ensuring you have a reliable ride for early morning flights or late-night arrivals. Travel in our clean AC cars with professional drivers who monitor flight timings and ensure a smooth, stress-free journey to the terminal.",
+    highlights: [
+      "On-time guarantee for flights",
+      "24x7 available (early morning/late night)",
+      "Spacious cars for luggage",
+      "Flight tracking for pickups",
+      "Doorstep pickup in Palanpur"
+    ],
+    metaTitle: "Palanpur to Ahmedabad Airport Taxi | 24x7 Cab | A K Tours",
     metaDesc:
-      "Palanpur to Ahmedabad airport transfer. On-time, comfortable, 24x7. Call +91 99793 57086.",
+      "Book reliable Palanpur to Ahmedabad Airport taxi. 24x7 service, on-time pickup, AC Innova & Dzire. Stress-free airport transfers. Call +91 99793 57086.",
+    isTopRoute: true,
+    multiDay: false,
+    bestTimeToVisit: "Available 24x7, 365 days a year.",
+    whatIncluded: [
+      "AC cab with a professional driver",
+      "Fuel and highway tolls included in estimate",
+      "Drop at Departure Terminal (T1/T2)",
+      "Pickup from any location in Palanpur",
+      "Assistance with luggage"
+    ],
+    longContent: `
+      <h3 class="text-xl font-bold mt-6 mb-3">Stress-Free Airport Transfers from Palanpur</h3>
+      <p>Missing a flight due to cab delays is a traveler's worst nightmare. With A K Tours and Travels, you can relax. Our airport transfer service is specifically designed for punctuality. Covering the 145 km distance in about 3 hours, our drivers ensure you reach Ahmedabad Airport well before your boarding time.</p>
+
+      <h3 class="text-xl font-bold mt-6 mb-3">24x7 Early Morning & Late Night Service</h3>
+      <p>Flights don't wait, and neither do we. Whether your flight is at 4 AM or you are arriving at 2 AM, our cab service is available round-the-clock. For airport pickups, we track your flight status. Even if your flight is delayed, our driver will be waiting for you at the arrival gate.</p>
+
+      <h3 class="text-xl font-bold mt-6 mb-3">Luggage Space & Car Options</h3>
+      <p>For airport transfers, luggage space is crucial. If you are traveling with 2-3 large suitcases, we highly recommend the <strong>Toyota Innova Crysta</strong> or <strong>Maruti Ertiga</strong>. For solo travelers or couples, the <strong>Swift Dzire</strong> has a surprisingly large boot. Call us at <strong>+91 99793 57086</strong> to book your airport cab.</p>
+    `,
+    faqs: [
+      {
+        q: "How early should I leave Palanpur for a flight in Ahmedabad?",
+        a: "We recommend leaving Palanpur at least 4 to 4.5 hours before your flight time to account for highway traffic and airport security checks.",
+      },
+      {
+        q: "Do you provide pickups from Ahmedabad Airport to Palanpur?",
+        a: "Yes, we provide both drops and pickups. Our driver will track your flight and wait for you at the terminal.",
+      },
+      {
+        q: "What if my flight is delayed?",
+        a: "For pickups from the airport, we track your flight. If it's delayed, there are no extra waiting charges for the first 60 minutes after landing.",
+      },
+      {
+        q: "Are airport entry/parking charges included?",
+        a: "Airport entry charges are charged extra at actuals as levied by the airport authority.",
+      },
+    ]
   },
   {
     slug: "palanpur-railway-station",
@@ -581,12 +889,56 @@ export const ROUTES: RouteData[] = [
     duration: "30 min",
     image: "/images/destinations/airport.jpg",
     description:
-      "On-time airport pickup and drop service at Sardar Vallabhbhai Patel International Airport, Ahmedabad. Early morning and late-night transfers available with guaranteed punctuality.",
-    highlights: ["Ahmedabad Airport", "On-Time Pickup", "24x7 Available", "Meet & Greet"],
-    metaTitle: "Ahmedabad Airport Taxi Service | A K Tours and Travels",
+      "Catching a flight from Ahmedabad or just landed at SVPI Airport? A K Tours and Travels provides premium, on-time airport transfer services in Ahmedabad. We offer 24x7 pickups and drops from any location in Ahmedabad (SG Highway, Bopal, Satellite, etc.) to the Domestic and International terminals. Travel in our clean AC cars with professional drivers who track your flight and ensure you never miss a flight or wait at the airport.",
+    highlights: [
+      "24x7 On-time Airport Pickups & Drops",
+      "Flight tracking for arrivals",
+      "Clean AC cars (Dzire, Ertiga, Innova)",
+      "Meet & Greet at the terminal",
+      "No hidden charges"
+    ],
+    metaTitle: "Ahmedabad Airport Taxi Service | 24x7 Pickup & Drop | A K Tours",
     metaDesc:
-      "Book Ahmedabad airport pickup/drop taxi. On-time, comfortable, 24x7. Call +91 99793 57086.",
+      "Book reliable Ahmedabad Airport taxi. 24x7 pickup and drop service from anywhere in Ahmedabad. On-time, AC cars, verified drivers. Call +91 99793 57086.",
+    isTopRoute: true,
+    multiDay: false,
+    bestTimeToVisit: "Available 24x7, 365 days a year.",
+    whatIncluded: [
+      "AC cab with a professional driver",
+      "Pickup or Drop at SVPI Airport (T1/T2)",
+      "Assistance with luggage",
+      "Waiting time included for airport pickups"
+    ],
+    longContent: `
+      <h3 class="text-xl font-bold mt-6 mb-3">Ahmedabad Airport Taxi - Reliable & Punctual</h3>
+      <p>The Sardar Vallabhbhai Patel International (SVPI) Airport is the busiest airport in Gujarat. Whether you are a business traveler flying out or a family arriving for a vacation, getting a reliable taxi is crucial. A K Tours and Travels specializes in Ahmedabad airport transfers. We monitor flight timings to ensure our drivers are at the terminal exactly when you arrive.</p>
+
+      <h3 class="text-xl font-bold mt-6 mb-3">Pickups from Anywhere in Ahmedabad</h3>
+      <p>We provide airport drops from all major areas of Ahmedabad, including SG Highway, Satellite, Bopal, Maninagar, Chandkheda, and Gandhinagar. Our drivers know the fastest routes to the airport to help you avoid city traffic and reach your terminal on time.</p>
+
+      <h3 class="text-xl font-bold mt-6 mb-3">Book Your Airport Ride</h3>
+      <p>Don't rely on local taxis or app-based cabs that cancel at the last minute. Book your Ahmedabad airport transfer with us in advance for a fixed, transparent price. Call us at <strong>+91 99793 57086</strong> to confirm your booking.</p>
+    `,
+    faqs: [
+      {
+        q: "Do you provide pickups from Ahmedabad Airport to Palanpur?",
+        a: "Yes, we provide direct outstation cabs from Ahmedabad Airport to Palanpur and other cities in Gujarat.",
+      },
+      {
+        q: "How much waiting time is allowed for airport pickups?",
+        a: "We provide 45-60 minutes of free waiting time after your flight lands, which is enough to collect your luggage.",
+      },
+      {
+        q: "Are your cabs available early in the morning?",
+        a: "Yes, we operate 24x7. You can book a cab for a 3 AM or 4 AM airport drop without any issues.",
+      },
+      {
+        q: "What is the luggage capacity of the cars?",
+        a: "Our sedans can carry 2 large bags, while SUVs like Innova and Ertiga can comfortably carry 4-5 large suitcases.",
+      },
+    ]
   },
+
 
   // ============ DEESA ROUTES ============
   {
